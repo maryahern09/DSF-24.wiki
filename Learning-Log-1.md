@@ -16,15 +16,15 @@ Here is how the **rose/bud/thorn** learning model works:
 ****
 
 ### Rose:
-The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
+It was nice to get the first workshops started! I wasn't sure what to expect with these workshops, but the instructors were great and very welcoming. Something I appreciated about the way they taught/ how the lessons were set up, was the use of the visuals. They had some really well done and interesting images that helped me visualize the concepts a little better. It was interesting seeing all the different ways "Open Science" can be define. I understood the term to be more about transparent science, but it is so much more than that. 
 
 ### Bud:
-Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+I am interested in learning ways that data can be more open. Personally, this is a new concept to me since I have always worked in more clinical research settings where you are taught to guard patients information according to HIPPA. But, I really can see the value in allowing your science and data to be open to other researchers. Or even just trainees! I would love to get my hands on an open and large health data set so I could practice my skills, and answer questions I am particularly interested in. 
 
 ### Thorn:
-Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
+I think for the next FOSS session, I am going to look through the lecture and information a bit before the lecture. Some of those topics were new to me and I don't think they had enough time to sink in before we discussed them. I also wanted more time to look at the images and try to understand these topics more thoroughly. 
 
 ### Additional thought
-Write anything that you think would be important for YOU later on.
+I have none today. 
 
 ****
