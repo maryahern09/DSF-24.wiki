@@ -16,15 +16,14 @@ Here is how the **rose/bud/thorn** learning model works:
 ****
 
 ### Rose:
-The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
+I really liked the guest lecturer who discussed Data Management Plans. It was nice to get an introduction to the topic before he got on, but hearing him discuss how to operationalize this idea was really helpful. 
 
 ### Bud:
-Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+After listening to the guest lecturer and the instructors from FOSS, it has inspired me to meet with my mentor and discuss with her if our lab needs a Data Management Plan. Her and I are both new to the university so I am not sure if she has one yet. 
 
 ### Thorn:
-Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
+There was a lot of content to mull over in this lesson, and it was hard to know what applied to me and what didn't. I'm still not sure about the licensing topic and what is needed for that. 
 
 ### Additional thought
-Write anything that you think would be important for YOU later on.
-
+I think some of this open access stuff can be a little difficult for clinical trials research that I do. When we are working with patients and the data can contain personally identifiable information, we have to be sensitive about how open this data can ethically be. 
 ****
