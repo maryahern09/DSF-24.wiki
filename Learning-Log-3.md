@@ -16,15 +16,14 @@ Here is how the **rose/bud/thorn** learning model works:
 ****
 
 ### Rose:
-The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
+I loved Rudy's talk on project management! It is so much more than just being organized. It made me reflect on a lot of managers I have had through the years and I enjoyed discussing what makes a well managed project versus a poorly managed project. I also really liked that chart of time spent organizing versus time spent finding stuff.
 
 ### Bud:
-Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+Something I thought about after this is what is the role of the person who is being managed, especially if the project I'm working on is being managed poorly? What are the things I can do about it?
 
 ### Thorn:
-Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
+Just applying some of those project management principles during a time in my career where I am being managed more than managing. 
 
-### Additional thought
-Write anything that you think would be important for YOU later on.
+
 
 ****
