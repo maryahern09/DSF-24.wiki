@@ -16,13 +16,13 @@ Here is how the **rose/bud/thorn** learning model works:
 ****
 
 ### Rose:
-The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
+It was nice to go over the importance and necessity of documentation for data science. I also loved learning about all of the different software that is out there and what is available for certain tasks. 
 
 ### Bud:
-Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+I downloaded Visual Studio Code and am excited to explore it more. It seems like such a great platform for all different kinds of analyses. 
 
 ### Thorn:
-Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
+Not really this week since it was short! I have a lot to look into with Visual Studio code. I am excited to learn more about GitHub this week. 
 
 ### Additional thought
 Write anything that you think would be important for YOU later on.
