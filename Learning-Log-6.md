@@ -16,15 +16,14 @@ Here is how the **rose/bud/thorn** learning model works:
 ****
 
 ### Rose:
-The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
+I'm always so impressed with the Visualizations that FOSS uses! I liked being introduced to so many different products in the data science community that I can take advantage of. 
 
 ### Bud:
-Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+I'm really curious to look into NextFLow and different environments. 
 
 ### Thorn:
-Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
+I still don't fully understand NextFlow and what I am supposed to do with it. I need to look into it a little more!
 
 ### Additional thought
-Write anything that you think would be important for YOU later on.
-
+Look back at FOSS docs for some good info!
 ****
