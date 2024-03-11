@@ -16,15 +16,14 @@ Here is how the **rose/bud/thorn** learning model works:
 ****
 
 ### Rose:
-The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
+Today we learned about version control. I had heard about it before but it is never something I have put into practice. It was nice to hear a little more about the "why" of version control and how important it is. The workflow visualizations were really helpful.
 
 ### Bud:
-Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+I'm looking forward to putting this into practice with the current analysis I am running.
 
 ### Thorn:
-Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
+Learning all of those different vocab words for git was a little confusing but I'm sure it will become more clear with practice!
 
 ### Additional thought
-Write anything that you think would be important for YOU later on.
-
+The Foss session for this lesson (Week 4) has a really good tutorial and walk through of GitHub and would be a good reference to go back to later on.
 ****
