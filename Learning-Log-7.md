@@ -16,15 +16,14 @@ Here is how the **rose/bud/thorn** learning model works:
 ****
 
 ### Rose:
-The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
+This week we learned about containers which was a new topic for me! I actually just ran into this problem a little while back with having the wrong version of something and it completely messed up my code, so it's nice to know there is a work around for this! I am also see this being a really important thing to know about as I continue down my data science track!
 
 ### Bud:
-Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+Need to dig in deeper to containers and start getting practice with it. 
 
 ### Thorn:
-Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
+As mentioned earlier, this is something that is completely knew to me and I'm still wrapping my head around it!
 
 ### Additional thought
-Write anything that you think would be important for YOU later on.
-
+Nope!
 ****
